@@ -1,0 +1,245 @@
+.btn-pastel {
+    background: linear-gradient(135deg, #d4b8ff, #caa8ff);
+    color: #4a2e6f;
+    padding: 14px 28px;
+    font-size: 18px;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    box-shadow: 0 6px 14px rgba(140, 98, 180, 0.25);
+    transition: 0.35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-pastel::before {
+    content: "";
+    position: absolute;
+    top: 0; left: -120%;
+    width: 120%;
+    height: 100%;
+    background: rgba(255,255,255,0.35);
+    filter: blur(6px);
+    transform: skewX(-20deg);
+    transition: 0.45s ease;
+}
+
+.btn-pastel:hover::before {
+    left: 120%;
+}
+
+.btn-pastel:hover {
+    transform: translateY(-4px) scale(1.04);
+    box-shadow: 0 10px 22px rgba(140, 98, 180, 0.33);
+}
+
+.btn-pastel:active {
+    transform: scale(0.96);
+    box-shadow: 0 4px 12px rgba(140, 98, 180, 0.26);
+}
+
+/* HEADER */
+.header-pastel {
+    text-align: center;
+    padding: 40px 20px 20px;
+    background: linear-gradient(145deg, #f2e6ff, #e7d4ff);
+    border-radius: 0 0 30px 30px;
+}
+
+.title-main {
+    font-size: 36px;
+    color: #5c3c92;
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+
+.title-year {
+    font-size: 20px;
+    color: #7a57b3;
+    margin: 0;
+}
+
+/* NAVIGATION */
+.nav-pastel {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    padding: 18px 10px;
+    background: #efe0ff;
+    border-bottom: 2px solid #e0caff;
+}
+
+.nav-pastel a {
+    text-decoration: none;
+    color: #5b3d8a;
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.nav-pastel a:hover {
+    background: #d8c2ff;
+    color: #3e2660;
+    box-shadow: 0 4px 10px rgba(100, 70, 150, 0.2);
+}
+
+/* HERO SECTION */
+.hero-pastel {
+    text-align: center;
+    padding: 60px 20px 40px;
+}
+
+.hero-title {
+    font-size: 28px;
+    color: #5b3c8d;
+    margin-bottom: 10px;
+}
+
+.hero-desc {
+    font-size: 18px;
+    color: #6d5898;
+    margin-bottom: 30px;
+}
+
+.hero-img-box {
+    display: flex;
+    justify-content: center;
+}
+
+.hero-img {
+    width: 320px;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(120, 80, 160, 0.25);
+    transition: 0.4s ease;
+}
+
+.hero-img:hover {
+    transform: scale(1.04) translateY(-4px);
+    box-shadow: 0 16px 28px rgba(120, 80, 160, 0.32);
+}
+
+/* GIỚI THIỆU */
+.intro-pastel {
+    text-align: center;
+    padding: 60px 20px;
+    background: #f8f1ff;
+    border-radius: 30px;
+    margin: 40px 10px;
+}
+
+/* TIÊU ĐỀ CHUNG */
+.title-section {
+    text-align: center;
+    color: #5b3d8a;
+    font-size: 26px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-weight: 700;
+}
+
+/* HOẠT ĐỘNG */
+.section-activity {
+    padding: 40px 20px;
+    background: #f8f1ff;
+    border-radius: 20px;
+    margin: 40px 12px;
+}
+
+.activity-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.activity-card {
+    padding: 18px;
+    background: white;
+    border-radius: 14px;
+    text-decoration: none;
+    color: #5d3d94;
+    font-weight: 600;
+    box-shadow: 0 6px 14px rgba(120, 80, 160, 0.18);
+    transition: 0.25s ease;
+}
+
+.activity-card:hover {
+    transform: translateY(-4px);
+    background: #ece1ff;
+    box-shadow: 0 10px 20px rgba(120, 80, 160, 0.28);
+}
+
+/* THÀNH VIÊN */
+.section-member {
+    padding: 40px 20px;
+}
+
+.card-member {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px 22px;
+    margin: 18px 0;
+    box-shadow: 0 8px 16px rgba(110, 70, 160, 0.18);
+    transition: 0.25s ease;
+}
+
+.card-member:hover {
+    transform: translateY(-4px);
+    background: #f4eaff;
+}
+
+/* CARD GIÁO VIÊN – nổi bật hơn */
+.highlight {
+    background: linear-gradient(135deg, #f3e4ff, #ead8ff);
+    border-left: 6px solid #7f57c6;
+    box-shadow: 0 8px 20px rgba(130, 90, 180, 0.25);
+}
+
+/* Tiêu đề phần */
+.section-title {
+    text-align: center;
+    font-size: 26px;
+    color: #6a4fb3;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* Bố cục thẻ tổ trưởng */
+.to-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    padding: 0 20px;
+}
+
+/* Card tổ trưởng */
+.to-card {
+    background: #f3eaff;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 3px 10px rgba(106, 79, 179, 0.15);
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.to-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(106, 79, 179, 0.25);
+}
+
+/* Tên tổ trưởng */
+.to-card .name {
+    font-size: 18px;
+    color: #4d358a;
+    font-weight: 600;
+    margin: 6px 0;
+}
+
+/* Vai trò */
+.to-card .role {
+    color: #6a4fb3;
+    font-size: 14px;
+}

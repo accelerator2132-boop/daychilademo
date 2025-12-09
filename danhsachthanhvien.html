@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Danh Sách Thành Viên Lớp</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .list-container {
+            width: 80%;
+            margin: auto;
+            max-height: 80vh;
+            overflow-y: auto;
+            padding-right: 10px;
+        }
+
+        .student {
+            display: flex;
+            background: white;
+            margin-bottom: 15px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.07);
+            gap: 15px;
+        }
+
+        .student img {
+            width: 120px;
+            height: 120px;
+            border-radius: 10px;
+            object-fit: cover;
+            background: #ddd;
+        }
+
+        .info {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .name {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .desc {
+            font-size: 14px;
+            color: #555;
+            margin-top: 5px;
+        }
+
+        a.back {
+            display: block;
+            width: fit-content;
+            margin: 25px auto;
+            padding: 10px 15px;
+            background: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        /* Thanh cuộn mượt hơn */
+        .list-container::-webkit-scrollbar {
+            width: 8px;
+        }
+        .list-container::-webkit-scrollbar-thumb {
+            background: #bbb;
+            border-radius: 10px;
+        }
+        .list-container::-webkit-scrollbar-thumb:hover {
+            background: #999;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Danh Sách Thành Viên Lớp</h2>
+
+    <div class="list-container">
+
+        <!-- Mẫu. Bạn copy 44 lần và điền thông tin -->
+        <div class="student">
+            <img src="images/anh1.jpg" alt="Ảnh học sinh 1">
+            <div class="info">
+                <div class="name">Nguyễn Thị Lan Anh</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+        <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Võ Kiều Anh</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Lê Nguyễn Thiên Ân</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Huỳnh Thị Thùy Dương</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Phạm Thị Minh Đạt</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Huỳnh Minh Đoàn</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Đỗ Thị Mỹ Hạnh</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Huỳnh Thị Ngọc Hạnh</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Nguyễn Anh Hào</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Bùi Thế Hiển</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Lê Nữ Hoàng Hoa</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Đoàn Thị Quỳnh Hương</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Phan Quỳnh Hương</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Phạm Gia Khiêm</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Nguyễn Thị Thanh Kiều</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh16.jpg" alt="Ảnh học sinh 16">
+            <div class="info">
+                <div class="name">Võ Thuý Kiều</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh17.jpg" alt="Ảnh học sinh 17">
+            <div class="info">
+                <div class="name">Nguyễn Đinh Nhã Kỳ</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Nguyễn Hoàng Long</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Nguyễn Nhựt Minh</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Trần Thị Bích Ngọc</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Nguyễn Hoàng Nguyên</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Bùi Bách Nhẫn</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Huỳnh Lê Yến Nhi</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Phạm Huỳnh Ý Nhi</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh25.jpg" alt="Ảnh học sinh 25">
+            <div class="info">
+                <div class="name">Trần Huỳnh Như</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Trương Ngọc Sơn</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Dương Minh Tâm</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Huỳnh Mai Xuân Thi</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Trần Thị Thoa</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Nguyễn Phú Thuận</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Trần Anh Thư</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Phạm Thái Toàn</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Nguyễn Thị Bích Trâm</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Đặng Thị Bảo Trân</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Nguyễn Trần Bảo Trân</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Nguyễn Hồ Minh Triết</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Tống Bằng Triều</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Nguyễn Hoàng Phước Trọng</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Trần Huỳnh Tú Vân</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh40.jpg" alt="Ảnh học sinh 40">
+            <div class="info">
+                <div class="name">Nguyễn Dương Thảo Vy</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Nguyễn Ngọc Bảo Vy</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh42.jpg" alt="Ảnh học sinh 42">
+            <div class="info">
+                <div class="name">Phạm Thị Kiều Vy</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Việt Nguyễn Tường Vy</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+         <div class="student">
+            <img src="images/anh2.jpg" alt="Ảnh học sinh 2">
+            <div class="info">
+                <div class="name">Đinh Hoàng Ý</div>
+                <div class="desc">Mô tả ngắn về học sinh này.</div>
+            </div>
+        </div>
+
+        <!-- ... tiếp tục cho đến 44 thành viên -->
+
+    </div>
+
+    <a class="back" href="project.html">Quay về trang trước</a>
+
+</body>
+</html>
